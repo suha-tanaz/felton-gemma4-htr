@@ -1,0 +1,32 @@
+# Python caches & environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# Slurm & runtime logs
+logs/*
+!logs/.gitkeep
+*.err
+*.out
+*.log
+watchdog_state.json
+
+# Raw archival scans, model weights, HF caches, and raw transcriptions
+felton_dataset/
+gemma_finetuned/
+hf_cache/
+raw_transcriptions/
+*_pred.txt
+*.zip
+
+# Secrets & environment files
+.env
+.env.*
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
